@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PineappleOS Downloads</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#2f8f46;
+    color:white;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2f8f46,#49b265);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:white;
+    color:#2f8f46;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.search{
+    max-width:800px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+.search input{
+    width:100%;
+    padding:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.section-title{
+    text-align:center;
+    margin:30px 0;
+    font-size:32px;
+}
+
+.iso-grid{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.iso-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.iso-card:hover{
+    transform:translateY(-5px);
+}
+
+.iso-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.iso-content{
+    padding:20px;
+}
+
+.iso-content h3{
+    margin-bottom:10px;
+}
+
+.iso-content p{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.download{
+    display:inline-block;
+    text-decoration:none;
+    background:#2f8f46;
+    color:white;
+    padding:10px 20px;
+    border-radius:6px;
+}
+
+.stats{
+    background:white;
+    margin-top:60px;
+    padding:50px;
+}
+
+.stats-container{
+    display:flex;
+    justify-content:center;
+    gap:70px;
+    flex-wrap:wrap;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat h2{
+    color:#2f8f46;
+    font-size:40px;
+}
+
+footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">🍍 PineappleOS</div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Descargas</a>
+        <a href="#">Documentación</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Descarga tus ISOs favoritas</h1>
+    <p>Sistema rápido, seguro y gratuito para compartir imágenes ISO.</p>
+
+    <a href="#isos" class="btn">Ver descargas</a>
+</section>
+
+<div class="search">
+    <input type="text" placeholder="Buscar ISO...">
+</div>
+
+<h2 class="section-title" id="isos">Últimas ISOs</h2>
+
+<section class="iso-grid">
+
+    <div class="iso-card">
+        <img src="https://picsum.photos/500/300?1" alt="">
+        <div class="iso-content">
+            <h3>PineappleOS 1.0</h3>
+            <p>Versión estable basada en Linux.</p>
+            <a href="pineappleos.iso" class="download">Descargar</a>
+        </div>
+    </div>
+
+    <div class="iso-card">
+        <img src="https://picsum.photos/500/300?2" alt="">
+        <div class="iso-content">
+            <h3>Windows 10</h3>
+            <p>Imagen ISO de prueba.</p>
+            <a href="#" class="download">Descargar</a>
+        </div>
+    </div>
+
+    <div class="iso-card">
+        <img src="https://picsum.photos/500/300?3" alt="">
+        <div class="iso-content">
+            <h3>Linux Mint</h3>
+            <p>Edición Cinnamon.</p>
+            <a href="#" class="download">Descargar</a>
+        </div>
+    </div>
+
+</section>
+
+<section class="stats">
+    <div class="stats-container">
+
+        <div class="stat">
+            <h2>50+</h2>
+            <p>ISOs disponibles</p>
+        </div>
+
+        <div class="stat">
+            <h2>10K+</h2>
+            <p>Descargas</p>
+        </div>
+
+        <div class="stat">
+            <h2>99%</h2>
+            <p>Disponibilidad</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 PineappleOS Downloads | Todos los derechos reservados
+</footer>
+
+</body>
+</html>
