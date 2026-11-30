@@ -1,0 +1,41 @@
+[
+  {
+    "id": "pineappleos-1-0",
+    "name": "PineappleOS",
+    "version": "1.0",
+    "description": "Versión estable basada en Linux.",
+    "emoji": "🍍",
+    "colors": ["#2f8f46", "#49b265"],
+    "source": "release",
+    "url": "https://github.com/DirectJX/directjx.github.io/releases/latest",
+    "size": null,
+    "sha256": null,
+    "tags": ["linux", "pineappleos", "estable"]
+  },
+  {
+    "id": "windows-10",
+    "name": "Windows 10",
+    "version": "Oficial",
+    "description": "Descarga oficial desde Microsoft. Esta web no aloja la imagen.",
+    "emoji": "🪟",
+    "colors": ["#0b5cad", "#3b8de0"],
+    "source": "official",
+    "url": "https://www.microsoft.com/software-download/windows10ISO",
+    "size": null,
+    "sha256": null,
+    "tags": ["windows", "microsoft"]
+  },
+  {
+    "id": "linux-mint-cinnamon",
+    "name": "Linux Mint",
+    "version": "Cinnamon",
+    "description": "Edición Cinnamon. Descarga desde el sitio oficial del proyecto.",
+    "emoji": "🌿",
+    "colors": ["#3f8f3f", "#87cf3e"],
+    "source": "official",
+    "url": "https://linuxmint.com/download.php",
+    "size": null,
+    "sha256": null,
+    "tags": ["linux", "mint", "cinnamon"]
+  }
+]
